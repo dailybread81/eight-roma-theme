@@ -573,7 +573,7 @@
         "vertical_alignment_flex_direction_column": "flex-end",
         "gap": 16,
         "section_width": "page-width",
-        "section_height": "large",
+        "section_height": "full-screen",
         "section_height_custom": 60,
         "background_color": "{{ settings.color_palette.foreground }}",
         "toggle_overlay": false,
