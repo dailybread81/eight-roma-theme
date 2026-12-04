@@ -1247,7 +1247,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<p>We make things that work better and last longer. Our products solve real problems with clean design and honest materials.</p>",
+            "text": "<p>A suit that doesn't wait for an occasion. It sits, walks, crosses the city and stays composed. One suite, one rule.</p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -1273,7 +1273,7 @@
           "type": "button",
           "name": "t:names.button",
           "settings": {
-            "label": "Shop now",
+            "label": "Wear them",
             "link": "shopify://collections/suites",
             "open_in_new_tab": false,
             "style_class": "button",
