@@ -1294,6 +1294,7 @@
         "text_Weby8P",
         "button_VThQN3"
       ],
+      "disabled": true,
       "name": "t:names.rich_text_section",
       "settings": {
         "content_direction": "column",
@@ -1414,6 +1415,7 @@
           "block_order": []
         }
       },
+      "disabled": true,
       "name": "t:names.featured_product",
       "settings": {
         "product": "double-breasted-suit-blue-velvet",
